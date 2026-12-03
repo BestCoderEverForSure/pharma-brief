@@ -27,7 +27,6 @@ Known upcoming pharma catalysts. The digest reads this file AND refreshes/extend
 > Tip: keep this trimmed to genuinely material, near-term catalysts. The digest will flag anything within 7 days automatically.
 
 ## Auto-detected (from recent briefs)
-- **2026-12-01** · IIT Madras Pharmaceutical Industry Meet (auto-detected 2026-11-02)
 - **2026-12-03** · AlzeCure Pharma presentation at ABGSC Investor Days (auto-detected 2026-11-25)
 - **2026-12-09** · BetterLife Pharma Annual General and Special Meeting (auto-detected 2026-09-30)
 - **2026-12-15** · FDA ruling on GRAS (auto-detected 2026-07-13)
