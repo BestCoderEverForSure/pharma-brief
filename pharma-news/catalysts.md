@@ -27,7 +27,6 @@ Known upcoming pharma catalysts. The digest reads this file AND refreshes/extend
 > Tip: keep this trimmed to genuinely material, near-term catalysts. The digest will flag anything within 7 days automatically.
 
 ## Auto-detected (from recent briefs)
-- **2026-12-03** · AlzeCure Pharma presentation at ABGSC Investor Days (auto-detected 2026-11-25)
 - **2026-12-09** · BetterLife Pharma Annual General and Special Meeting (auto-detected 2026-09-30)
 - **2026-12-15** · FDA ruling on GRAS (auto-detected 2026-07-13)
 - **2026-12-15** · Adagio Medical expects FDA PMA approval for vCLAS (auto-detected 2026-08-14)
@@ -53,6 +52,7 @@ Known upcoming pharma catalysts. The digest reads this file AND refreshes/extend
 - **2027-01-01** · Eikonoklastes opens European HQ (auto-detected 2026-11-17)
 - **2027-01-01** · Recursion FAP therapy Phase 3 study start (auto-detected 2026-11-20)
 - **2027-01-01** · EMA and HMA ACT EU Clinical Trial Scientific and CTIS Advice Pilots permanent (auto-detected 2026-11-22)
+- **2027-01-01** · OneSource Specialty Pharma to host institutional investor meet (auto-detected 2026-12-04)
 - **2027-01-12** · Trump administration rule on imported medicines (auto-detected 2026-10-15)
 - **2027-01-15** · India Pharma Expo (auto-detected 2026-06-15)
 - **2027-01-15** · UK plans to revoke Tavneos approval (auto-detected 2026-09-03)
